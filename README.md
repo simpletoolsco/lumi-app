@@ -1,6 +1,10 @@
 # Lumi
 
-Post videos to your WhatsApp status in the quality you filmed them, up to 4K at 120 fps.
+Lumi is a free, open source Android app that posts videos to your WhatsApp status without losing quality, up to 4K at 120 fps.
+
+**[Download the app](https://github.com/simpletoolsco/lumi/releases/latest)** · [Website](https://simpletoolsco.github.io/lumi/) · [How to post a WhatsApp status without losing quality](https://simpletoolsco.github.io/lumi/whatsapp-status-without-losing-quality/)
+
+![Lumi on Android, picking the quality for a WhatsApp status and trimming a video](https://simpletoolsco.github.io/lumi/img/share.png)
 
 WhatsApp normally squeezes status videos down to 720p. Lumi links to your account as a linked device, the same way WhatsApp Web does, and uploads the video itself, so WhatsApp doesn't squeeze it.
 
