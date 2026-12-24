@@ -1,0 +1,46 @@
+[
+ {
+  "q": "Kenapa Lumi minta nomor HP saya?",
+  "a": "WhatsApp memerlukannya untuk membuat kode tautan, sama seperti saat kamu menautkan WhatsApp Web. Kamu sendiri yang mengetik kode itu di WhatsApp. Lumi tidak pernah melihat kata sandi WhatsApp atau kode SMS kamu, dan nomor kamu hanya dikirim ke WhatsApp, bukan ke kami."
+ },
+ {
+  "q": "Apakah Lumi bisa membaca chat saya?",
+  "a": "Lumi menaut dengan cara yang sama seperti WhatsApp Web, jadi seperti WhatsApp Web, koneksinya menerima pesan kamu. Lumi mengabaikannya: Lumi tidak menampilkan, menyimpan, atau mengunggah chat kamu. Lumi hanya menyimpan yang diperlukan: login kamu, kontak kamu supaya status sampai ke orang yang tepat, dan daftar status yang kamu posting."
+ },
+ {
+  "q": "Di mana data saya disimpan?",
+  "a": "Di HP ini, di penyimpanan pribadi Lumi. Login kamu dienkripsi dengan kunci yang tersimpan di hardware aman HP kamu. Tidak ada server Lumi di antara kamu dan WhatsApp."
+ },
+ {
+  "q": "Bagaimana cara menghapus status yang saya posting dengan Lumi?",
+  "a": "Buka Postingan kamu di Lumi dan hapus di sana. Status langsung hilang untuk semua yang bisa melihatnya. Kalau kamu menghapusnya di WhatsApp, status hanya hilang dari HP kamu, karena WhatsApp tidak tahu ke siapa status Lumi dikirim. Lumi akan menghapusnya untuk semua saat WhatsApp memberi tahu nanti, tapi itu bisa makan waktu."
+ },
+ {
+  "q": "Apakah Lumi mengirim sesuatu ke servernya sendiri?",
+  "a": "Tidak. Lumi tidak punya server sendiri. Selain WhatsApp, Lumi hanya terhubung ke GitHub, untuk memeriksa pembaruan dan apakah posting sedang dijeda. Pemeriksaan itu tidak mengirim apa pun tentang kamu."
+ },
+ {
+  "q": "Siapa yang akan melihat status saya?",
+  "a": "Orang yang sama yang melihat status WhatsApp biasa kamu. Lumi mengikuti privasi status WhatsApp kamu. Untuk mengubah siapa yang melihatnya, buka WhatsApp → Pembaruan → ⋮ → Privasi status."
+ },
+ {
+  "q": "Kenapa video saya terlihat lebih tajam dengan Lumi?",
+  "a": "WhatsApp sangat memampatkan status untuk menghemat data, jadi detailnya jadi buram dan kotak-kotak. Lumi memposting langsung ke status kamu dengan kompresi yang jauh lebih sedikit, jadi detail rekaman kamu tetap terjaga, hingga 4K di 120 fps."
+ },
+ {
+  "q": "Bagaimana cara melepas tautan Lumi?",
+  "a": "Buka tab Setelan di Lumi dan ketuk Keluar. Kamu juga bisa melakukannya dari WhatsApp: ⋮ → Perangkat tertaut → Chrome (Lumi) → Keluar. Kalau kamu menghapus Lumi, hapus juga dari Perangkat tertaut."
+ },
+ {
+  "q": "Apakah Lumi dibuat oleh WhatsApp?",
+  "a": "Bukan. Lumi adalah aplikasi independen dari Pocketlight. Lumi bekerja lewat perangkat tertaut, fitur yang sama yang dipakai WhatsApp Web. WhatsApp bisa mengubah cara kerjanya kapan saja, dan kami akan memperbarui Lumi saat itu terjadi. Seperti aplikasi lain yang bukan buatan WhatsApp, kamu memakainya dengan risiko sendiri."
+ },
+ {
+  "q": "Kenapa saya tidak bisa posting lagi sekarang?",
+  "a": "Lumi mengizinkan hingga 15 status per jam. Itu jauh lebih banyak dari kebutuhan kebanyakan orang, dan tetap dalam pemakaian wajar membuat akun kamu tidak terlihat seperti bot bagi WhatsApp. Tunggu sebentar dan kamu bisa posting lagi."
+ },
+ {
+  "q": "Ada yang tidak berfungsi. Bagaimana cara menghubungi kalian?",
+  "a": "Email kami di crisp.status.app@gmail.com dan ceritakan apa yang terjadi. Screenshot sangat membantu."
+ }
+]

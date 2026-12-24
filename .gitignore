@@ -1,0 +1,23 @@
+# build output
+build/
+.gradle/
+.kotlin/
+.idea/
+*.apk
+*.aab
+/releases/
+
+# made by tools/pack_engine.py
+app/src/main/assets/engine.zip
+node_modules/
+
+# never commit these
+local.properties
+keystore.properties
+ads.properties
+*.jks
+*.keystore
+*.p12
+*.pem.key
+*private*
+.env*

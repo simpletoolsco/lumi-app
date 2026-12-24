@@ -1,0 +1,46 @@
+[
+  {
+    "q": "Why does Lumi ask for my phone number?",
+    "a": "WhatsApp needs it to make a pairing code, the same way you link WhatsApp Web. You type that code into WhatsApp yourself. Lumi never sees your WhatsApp password or any SMS code, and your number only goes to WhatsApp, never to us."
+  },
+  {
+    "q": "Can Lumi read my chats?",
+    "a": "Lumi links the way WhatsApp Web does, so like WhatsApp Web, its connection receives your messages. Lumi ignores them: it doesn't show, save or upload your chats. It keeps just what it needs: your login, your contacts so your status reaches the right people, and a list of the statuses you posted."
+  },
+  {
+    "q": "Where is my data kept?",
+    "a": "On this phone, in Lumi's private storage. Your login is encrypted with a key locked inside your phone's secure hardware. There are no Lumi servers between you and WhatsApp."
+  },
+  {
+    "q": "How do I delete a status I posted with Lumi?",
+    "a": "Open Your posts in Lumi and delete it there. That removes it for everyone who can see it, straight away. If you delete it in WhatsApp instead, it only leaves your phone, because WhatsApp doesn't know who a Lumi status was sent to. Lumi catches up and removes it for everyone the next time WhatsApp tells it, but that can take a while."
+  },
+  {
+    "q": "Does Lumi send anything to its own server?",
+    "a": "No. Lumi has no server of its own. Besides WhatsApp, it only talks to GitHub, to check for updates and whether posting is paused. Those checks send nothing about you."
+  },
+  {
+    "q": "Who will see my status?",
+    "a": "The same people who see your normal WhatsApp statuses. Lumi follows your WhatsApp status privacy. To change who sees it, open WhatsApp → Updates → ⋮ → Status privacy."
+  },
+  {
+    "q": "Why do my videos look sharper with Lumi?",
+    "a": "WhatsApp squeezes statuses hard to save data, so detail turns blurry and blocky. Lumi posts straight to your status with far less compression, so it keeps the detail you filmed, up to 4K at 120 fps."
+  },
+  {
+    "q": "How do I unlink Lumi?",
+    "a": "Open the Settings tab in Lumi and tap Log out. You can also do it from WhatsApp: ⋮ → Linked devices → Chrome (Lumi) → Log out. If you uninstall Lumi, remove it from Linked devices too."
+  },
+  {
+    "q": "Is Lumi made by WhatsApp?",
+    "a": "No. Lumi is an independent app by Pocketlight. It works through linked devices, the same feature WhatsApp Web uses. WhatsApp can change how that works at any time, and we'll update Lumi when it does. Like any app not made by WhatsApp, you use it at your own risk."
+  },
+  {
+    "q": "Why can't I post more right now?",
+    "a": "Lumi lets you post up to 15 statuses an hour. That's far more than most people need, and staying inside normal use keeps your account from looking like a bot to WhatsApp. Wait a little and you can post again."
+  },
+  {
+    "q": "Something isn't working. How do I reach you?",
+    "a": "Email us at crisp.status.app@gmail.com and tell us what happened. A screenshot helps a lot."
+  }
+]

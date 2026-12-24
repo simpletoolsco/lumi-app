@@ -1,0 +1,12 @@
+{
+  "name": "lumi-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Links to WhatsApp and posts statuses for Lumi",
+  "dependencies": {
+    "baileys": "7.2.4",
+    "pino": "^9.6.0"
+  },
+  "license": "GPL-3.0-only"
+}
